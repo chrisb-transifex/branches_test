@@ -5,26 +5,6 @@
       <trans-unit id="button.submit">
         <source>Submit</source>
       </trans-unit>
-
-      <trans-unit id="message.welcome">
-        <source>Welcome, {0}!</source>
-      </trans-unit>
-
-      <trans-unit id="message.welcome">
-        <source>Welcome, {0}!</source>
-      </trans-unit>
-
-      <trans-unit id="tooltip.save">
-        <source>Save your changes</source>
-      </trans-unit>
-      
-      trans-unit id="link.home">
-        <source>Home</source>
-      </trans-unit
-      
-      <trans-unit id="description.terms">
-        <source>Please read and agree to the terms and conditions.</source>
-      </trans-unit>
     </body>
   </file>
 </xliff>
