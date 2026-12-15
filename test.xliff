@@ -3,7 +3,7 @@
   <file original="global.xml" source-language="en" datatype="plaintext">
     <body>
       <trans-unit id="button.submit">
-        <source>Submit Level 1</source>
+        <source>Submit Level 2</source>
       </trans-unit>
     </body>
   </file>
